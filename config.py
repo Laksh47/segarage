@@ -32,6 +32,7 @@ class Config(object):
   PER_PAGE = 50
 
   ELASTICSEARCH_URL = os.environ.get('ELASTICSEARCH_URL')
+  ELASTICSEARCH_INDEX = os.environ.get('ELASTICSEARCH_INDEX')
 
   PERMANENT_SESSION_LIFETIME =  timedelta(days=1) ## For Flask session cookies
 
